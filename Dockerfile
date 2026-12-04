@@ -11,12 +11,10 @@ USER 0
 
 WORKDIR /opt/src
 
-# Install curl for health checks and public IP lookup.
-# Base image is CentOS Stream 9 (sclorg/python-312-c9s) — uses dnf.
-RUN dnf install -y ca-certificates \
-    && dnf swap -y curl-minimal curl --allowerasing \
-    && dnf clean all \
-    && rm -rf /var/cache/dnf \
+# Install curl and CA certificates for health checks and HTTPS requests.
+RUN microdnf install -y ca-certificates curl \
+    && microdnf clean all \
+    && rm -rf /var/cache/dnf /var/cache/yum \
     && mkdir -p /var/lib/docling \
     && chown 1001:0 /var/lib/docling \
     && chmod g=u /var/lib/docling
