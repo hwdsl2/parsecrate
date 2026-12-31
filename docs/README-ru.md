@@ -24,7 +24,7 @@ ParseCrate представляет собой API обработки докум
 
 **Попробовать онлайн:** [Открыть в Colab](https://selfhostedaistack.com/parsecrate-notebook) (Docker и локальная установка не требуются)
 
-Также доступен в составе [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md), который развёртывает полный AI-стек на собственном сервере одной командой.
+**Также доступно:** [EmbedCrate](https://github.com/hwdsl2/embedcrate/blob/main/docs/README-ru.md) для векторизации текста, [InferCrate](https://github.com/hwdsl2/infercrate/blob/main/docs/README-ru.md) для локального запуска языковых моделей и [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md) для ответов на вопросы по документам.
 
 > 📘 **The Self-Hosted AI Builder’s Guide** показывает, как настроить этот сервис и подключить его к другим инструментам ИИ в собственной инфраструктуре. **Электронная книга сейчас за $0.99** ([Kindle](https://books2read.com/aiguide?store=amazon) и [Google Play](https://books2read.com/aiguide?store=google)) · [Книга в мягкой обложке](https://books2read.com/aiguide?store=amazon-paperback&format=PAPERBACK)
 

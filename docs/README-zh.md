@@ -24,7 +24,7 @@ ParseCrate 是一个自托管的文档处理 API，由 [Docling](https://github.
 
 **在线试用：** [在 Colab 中打开](https://selfhostedaistack.com/parsecrate-notebook)（无需 Docker 或本地安装）
 
-也可作为 [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-zh.md) 的一部分使用，一条命令即可部署完整的自托管 AI 技术栈。
+**另提供：** [EmbedCrate](https://github.com/hwdsl2/embedcrate/blob/main/docs/README-zh.md)（文本向量化）、[InferCrate](https://github.com/hwdsl2/infercrate/blob/main/docs/README-zh.md)（在本地运行语言模型）和 [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-zh.md)（文档问答）。
 
 > 📘 **The Self-Hosted AI Builder’s Guide** 介绍如何配置此服务，并将其与其他自托管 AI 工具集成。 **电子书现价 $0.99**（[Kindle](https://books2read.com/aiguide?store=amazon)、[Google Play](https://books2read.com/aiguide?store=google)） · [平装书](https://books2read.com/aiguide?store=amazon-paperback&format=PAPERBACK)
 
